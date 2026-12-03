@@ -20,25 +20,25 @@ cask "restorekit-cli" do
     end
   end
 
-  version "0.8.0"
+  version "0.8.1"
 
   on_macos do
     on_arm do
-      sha256 "715aeaab3012979aed753d40af9a0b5edad4746f174d39911e9e12c3aef13417"
+      sha256 "b3e84ab0024625e246d05dcc0cc9f97684ed4af67ea5c8fe03ad5f8ccea48d79"
       url "https://github.com/fcjr/restorekit/releases/download/v#{version}/restorekit_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "28b78294725d78a96b3450524792bb6b68e01e3ae1f4ffd0a07d4a96b8e314ec"
+      sha256 "8cd9106a4e476a0bbb04fdd42bbf8ccf450780f3100288e78f7dc85122ebdc5c"
       url "https://github.com/fcjr/restorekit/releases/download/v#{version}/restorekit_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "687914baf1187947eab82e12c9eab5a6f6547ec05706dc65f7865540fd480a0e"
+      sha256 "5cfa11aba30876c43bf8ad939f71260dac1f82c17ece5469efea47724bb1ca68"
       url "https://github.com/fcjr/restorekit/releases/download/v#{version}/restorekit_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c234c4344f4aa5e936955fb1859865fc1a24b2f01f49f7348660835b6106c6b7"
+      sha256 "8d4115eb5784b49bf8525c3e78556d3519e094c3ff53e504279b3dc9a0dc1ad5"
       url "https://github.com/fcjr/restorekit/releases/download/v#{version}/restorekit_#{version}_linux_amd64.tar.gz"
     end
   end
