@@ -1,8 +1,8 @@
 # Template for the RestoreKit app cask. release-app.yml fills in the version and
 # sha256 from the built .dmg and pushes the result to fcjr/homebrew-fcjr.
 cask "restorekit" do
-  version "0.8.0"
-  sha256 "273163f651b9a262fe943caff92f1e384ab5efa596e507c6b07acbb4162131cc"
+  version "0.8.1"
+  sha256 "880a4b7cd29ba696e510298e806a57a5b5e9b51da7bc5f4b24fc27928bd9d35f"
 
   url "https://github.com/fcjr/restorekit/releases/download/v#{version}/RestoreKit_#{version}_aarch64.dmg"
   name "RestoreKit"
